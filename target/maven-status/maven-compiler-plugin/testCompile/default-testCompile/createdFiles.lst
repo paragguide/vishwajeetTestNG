@@ -1,0 +1,7 @@
+testcases\LoginTest.class
+utility\MakeConnectionPOI.class
+core\Hook.class
+externalxpath\AmazonXpath.class
+testcases\ShopTest.class
+core\Page.class
+utility\Report.class
