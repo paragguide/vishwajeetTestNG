@@ -1,0 +1,10 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 92.084 s <<< FAILURE! - in TestSuite
+testcases.LoginTest.afterTest  Time elapsed: 15.317 s  <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	Page title not match expected [Amazon Signin] but found [Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in],
+	expected [null] but found []
+

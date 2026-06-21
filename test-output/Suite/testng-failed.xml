@@ -10,7 +10,9 @@
     <classes>
       <class name="testcases.ShopTest">
         <methods>
-          <include name="searchproduct"/>
+          <include name="beforeTest"/>
+          <include name="afterTest"/>
+          <include name="searchproduct" invocation-numbers="0"/>
         </methods>
       </class> <!-- testcases.ShopTest -->
       <class name="testcases.LoginTest">
