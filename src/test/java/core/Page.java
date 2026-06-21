@@ -44,6 +44,7 @@ public class Page
 		  if(browser.equalsIgnoreCase("chrome"))
 			{
 				driver = new ChromeDriver();
+				System.out.println("hii..");
 			}
 			else if(browser.equalsIgnoreCase("edge"))
 			{
